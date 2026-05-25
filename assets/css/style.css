@@ -1,0 +1,859 @@
+.btn-kirim-rsvp, 
+button.btn-kirim-rsvp {
+    background-color: #f15b91 !important;
+    border-color: #f15b91 !important;
+    color: #ffffff !important;
+    font-weight: 600 !important;
+    padding: 6px 20px !important;
+    border-radius: 6px !important;
+}
+.btn-kirim-rsvp:hover {
+    background-color: #d6336c !important;
+    border-color: #d6336c !important;
+}
+
+/* DESIGN TOMBOL KIRIM HADIAH PINK */
+.btn-pink {
+    background-color: #f15b91 !important;
+    color: #ffffff !important;
+    padding: 12px 30px !important;
+    border: none !important;
+    font-weight: bold !important;
+    box-shadow: 0 4px 10px rgba(241, 91, 145, 0.3) !important;
+}
+
+/* WADAH KARTU ATM HITAM */
+.credit-card {
+    background-color: #222222 !important;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    width: 100%;
+    max-width: 340px; 
+    height: 200px;    
+    color: #ffffff !important;
+    position: relative !important;
+    margin: 20px auto !important;
+    overflow: hidden;
+}
+
+/* MENGUNCI LOGO BANK (BCA / SHOPEE) AGAR KECIL PROPORSIAL */
+.card-logo {
+    width: 80px !important;       
+    height: auto !important;      
+    position: absolute !important;
+    top: 15px !important;
+    right: 20px !important;
+}
+
+/* KONTEN TENGAH KARTU */
+.card-container {
+    display: flex !important;
+    align-items: center !important;
+    position: absolute !important;
+    top: 75px !important;
+    left: 20px !important;
+    width: calc(100% - 40px) !important;
+}
+
+/* MENGUNCI UKURAN CHIP KUNING AGAR PAS */
+.card-sim {
+    width: 40px !important;       
+    height: auto !important;
+    margin-right: 15px !important;
+}
+
+.card-number {
+    font-family: 'Courier New', monospace;
+    font-size: 18px !important;
+    font-weight: bold !important;
+    color: #ffffff !important;
+    letter-spacing: 1px !important;
+}
+
+.card-name {
+    font-family: 'Courier New', monospace;
+    font-size: 14px !important;
+    color: #ffffff !important;
+    position: absolute !important;
+    bottom: 20px !important;
+    left: 20px !important;
+    text-transform: uppercase !important;
+}
+
+.copy-button {
+    font-family: 'Courier New', monospace;
+    position: absolute !important;
+    bottom: 15px !important;
+    right: 20px !important;
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    border: none !important;
+    padding: 5px 12px !important;
+    border-radius: 4px !important;
+    cursor: pointer !important;
+    font-size: 12px !important;
+    text-decoration: none !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2) !important;
+}
+.timeline {
+	list-style: none;
+	padding: 20px 0 20px;
+	position: relative;
+}
+
+.timeline:before {
+	content: " ";
+	top: 0;
+	bottom: 0;
+	position: absolute;
+	width: 1px;
+	background-color: var(--light-grey);
+	left: 50%;
+	margin-left: 0;
+}
+
+.timeline > li {
+	margin-bottom: 120px; 
+	position: relative;
+}
+
+.timeline > li:before, .timeline > li:after {
+	content: " ";
+	display: table; 
+}
+
+.timeline > li:after {
+	clear: both;
+}
+
+.timeline > li > .timeline-panel {
+	width: 40%;
+	float: left;
+	border: 1px solid var(--very-light-grey);
+	padding: 30px;
+	position: relative;
+	border-radius: 4px;
+	background-color: var(--white);
+}
+
+.timeline > li > .timeline-panel:before {
+	content: " ";
+	position: absolute;
+	top: 65px;
+	right: -15px;
+	display: inline-block;
+	border-top: 15px solid transparent;
+	border-left: 15px solid var(--very-light-grey);
+	border-right: 0 solid var(--very-light-grey);
+	border-bottom: 15px solid transparent;
+} 
+
+.timeline > li > .timeline-panel:after {
+	content: " ";
+	position: absolute;
+	top: 66px;
+	right: -14px;
+	display: inline-block;
+	border-top: 14px solid transparent;
+	border-left: 14px solid var(--white);
+	border-right: 0 solid var(--white);
+	border-bottom: 14px solid transparent;
+} 
+
+.timeline > li > .timeline-badge {
+	background-size: cover !important;
+	background-position: center !important;
+	background-repeat: no-repeat !important;
+	width: 120px !important;
+	height: 120px !important;
+	position: absolute !important;
+	top: 0 !important; 
+	left: 50% !important;
+	margin-left: -60px !important;
+	z-index: 100 !important;
+	border-radius: 50% !important;
+	border: 4px solid #ffffff !important; 
+	box-shadow: 0 4px 10px rgba(0,0,0,0.15) !important;
+}
+
+.timeline > li.timeline-inverted > .timeline-panel {
+	float: right;
+}
+
+.timeline > li.timeline-inverted > .timeline-panel:before {
+	border-left-width: 0;
+	border-right-width: 15px;
+	left: -15px;
+	right: auto;
+	border-right-color: var(--very-light-grey);
+}
+
+.timeline > li.timeline-inverted > .timeline-panel:after {
+	border-left-width: 0;
+	border-right-width: 14px;
+	left: -14px;
+	right: auto;
+	border-right-color: var(--white);
+}
+
+.timeline-title {
+	margin-top: 0;
+}
+
+.timeline-date {
+	display: block;
+	margin-bottom: 20px;
+	font-size: 13px;
+	text-transform: uppercase;
+	letter-spacing: 2px;
+	color: #888;
+}
+
+.timeline-body > p, .timeline-body > ul {
+	margin-bottom: 0;
+}
+
+.timeline-body > p + p {
+	margin-top: 5px;
+}
+
+@media(max-width: 480px) {
+	.timeline > li > .timeline-panel {
+		width: 75% !important;
+	}
+
+	.timeline > li > .timeline-panel:before {
+		top: 30px;
+	}
+
+	.timeline > li > .timeline-panel:after {
+		top: 31px;
+	}
+
+	.timeline:before {
+		margin-left: -64px;
+	}
+
+	.timeline > li > .timeline-badge {
+		width: 60px;
+		height: 60px;
+		margin-left: -20px !important;
+	}
+}
+
+@media (max-width: 992px) {
+	.timeline:before {
+		left: 50px !important;
+	}
+
+	.timeline > li > .timeline-panel {
+		width: calc(100% - 100px) !important;
+		float: right !important;
+		margin-left: 80px !important;
+	}
+
+	.timeline > li > .timeline-badge {
+		left: 50px !important;
+		margin-left: -40px !important;
+		width: 80px !important; 
+		height: 80px !important;
+		top: 10px !important;
+	}
+
+	.timeline > li > .timeline-panel:before {
+		border-left-width: 0 !important;
+		border-right-width: 15px !important;
+		left: -15px !important;
+		right: auto !important;
+		border-right-color: #e5e5e5 !important;
+		top: 35px !important;
+	}
+
+	.timeline > li > .timeline-panel:after {
+		border-left-width: 0 !important;
+		border-right-width: 14px !important;
+		left: -14px !important;
+		right: auto !important;
+		border-right-color: #ffffff !important;
+		top: 36px !important;
+	}
+} /* FIXED: Menutup Query Media ke-1 di sini */
+
+/* PAKSA TOMBOL PINK AGAR MENGALAHKAN BOOTSTRAP */
+.btn-pink, 
+a.btn.btn-pink, 
+.card-acara .btn-pink {
+    background-color: #f15b91 !important;
+    background: #f15b91 !important;
+    color: #ffffff !important;            
+    display: inline-block !important;
+    padding: 10px 25px !important;
+    border-radius: 50px !important;       
+    text-decoration: none !important;
+    font-weight: bold !important;
+    border: none !important;
+    box-shadow: 0 4px 10px rgba(241, 91, 145, 0.3) !important;
+}
+
+.btn-pink:hover, 
+a.btn.btn-pink:hover {
+    background-color: #d6336c !important;
+    color: #ffffff !important;
+}
+
+:root {
+	--pink: #f14e95;
+	--pink-muted: #fdf4f8;
+	--pink-light: #fcdbe9;
+	--pink-hover: #d84686;
+	--white: #fff;
+	--grey: #ccc;
+	--light-grey: #d4d4d4;
+	--very-light-grey: #eee;
+	--dark-grey: #999;
+	--dark: #151515;
+	--black: #000;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+* {
+	font-family: 'Work Sans', sans-serif;
+}
+
+body.transition {
+	animation: fadeInAnimation ease 2s;
+	animation-iteration-count: 1;
+	animation-fill-mode: forwards;
+}
+
+@keyframes fadeInAnimation {
+	0% { opacity: 0; }
+	100% { opacity: 1; }
+}
+
+.open {
+	background-color: var(--white);
+	height: 100%;
+	width: 100%;
+	position: fixed;
+	top: 0%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	align-content: center;
+	justify-content: center;
+	z-index: 3;
+	overflow-y: hidden;
+	transition: transform 1s ease-in-out; /* FIXED: typo trasnform */
+}
+
+.doors {
+	width: 100%;
+	height: 100vh;
+	position: relative;
+	cursor: pointer;
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-end;
+}
+
+.door {
+	width: 50%;
+	height: 100%;
+	position: absolute;
+	transform-origin: left;
+	transition: transform 1s, filter 0.5s;
+	overflow: hidden;
+}
+
+.door img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.door.left {
+	left: 0 !important;
+}
+
+.door.right {
+	right: 0 !important;
+	transform-origin: right;
+}
+
+.heading-door {
+	position: absolute;
+	text-align: center;
+	width: 50%;
+	font-size: 54px;
+	margin: auto;
+}
+
+.heading-door.left { left: 0; }
+.heading-door.right { right: 0; }
+
+.huruf-sambung {
+	font-family: 'Sacramento', cursive;
+}
+
+.nav {
+	 position: fixed;
+	 bottom: 0;
+	 left: 0;
+	 right: 0;
+	 list-style-type: none;
+	 display: flex;
+	 background-color: var(--pink);
+	 height: 80px;
+	 z-index: 9999;
+	 pointer-events: auto;
+	 opacity: 0;
+	 visibility: hidden;
+	 transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+.nav.show {
+	 opacity: 1;
+	 visibility: visible;
+	 pointer-events: auto;
+}
+
+.nav li {
+	flex: 1;
+}
+
+.nav li a {
+	text-decoration: none;
+	color: var(--white);
+	width: 100%;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	font-size: 20px;
+	z-index: 1;
+	position: relative; 
+    cursor: pointer;
+}
+
+.nav li a:hover {
+	color: var(--white);
+}
+
+.nav li a.nav-item-music {
+	transform: translateY(-20%);
+	font-size: 30px;
+	top: -30px;
+	transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);	
+}
+
+.nav .nav-music {
+	width: 90px;
+	height: 90px;
+	border-radius: 50%;
+	background-color: var(--dark);
+	position: absolute;
+	top: -35px;
+	left: 50%;
+	transform: translateX(-50%);
+}
+
+.nav li a.rotate {
+	animation: rotateAnimation 5s linear infinite;
+}
+
+@keyframes rotateAnimation {
+	from { transform: rotate(0deg); }
+	to { transform: rotate(360deg); }
+}
+
+#hero-section h1 {
+	font-size: 40px;
+}
+
+#hero-section::before {
+	content: "";
+	position: absolute;
+	bottom: 0;
+	top: 0;
+	left: 0;
+	right: 0;
+	background: rgba(241, 78, 149, 0.4);
+	z-index: 1;
+}
+
+#hero-section {
+	width: 100%;
+	height: 100vh;
+	background: url("../img/prewed4.jpeg") top left;
+	background-size: cover;
+	position: relative;
+	background-position: center;	
+}
+
+#hero-section .container {
+	position: relative;
+	z-index: 3;
+}
+
+#hero-section .btn-get-started {
+	text-transform: uppercase;
+	text-decoration: none;
+	font-weight: bold;
+	font-size: 14px;
+	letter-spacing: 1px;
+	display: inline-block;
+	padding: 10px 28px;
+	transition: 0.5s;
+	color: var(--pink);
+	background: var(--white);
+}
+
+#hero-section .btn-get-started:hover {
+	background: var(--pink-hover);
+	color: var(--white);
+}
+
+.tect-pink {
+	color: var(--pink);
+}
+
+.pembuka-section {
+	padding-top: 75px;
+}
+
+.section-title {
+	text-align: center;
+	padding-bottom: 30px;
+}
+
+.section-title h3 {
+	margin: 15px 0 0 0;
+	font-size: 32px;
+}
+
+.section-title p {
+	margin: 15px auto 0 auto;
+}
+
+.section-bg {
+	background-color: var(--pink-muted);
+}
+
+/* Tambahkan kode ini di bagian paling bawah */
+.pembuka-section img.img-fluid {
+    max-width: 50%; /* Mengubah ukuran foto menjadi 50% dari ukuran semula */
+    display: block;
+    margin: 0 auto; /* Menjaga posisi foto tetap di tengah */
+}
+
+#content-section {
+	overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+	width: 8px;
+}
+::-webkit-scrollbar-track {
+	background: var(--pink-light);
+}
+::-webkit-scrollbar-thumb {
+	background: var(--pink);
+}
+::-webkit-scrollbar-thumb:hover {
+	background: var(--pink-hover);
+}
+
+html, body {
+	overflow-y: auto !important;
+	height: auto !important;
+}
+
+.card-acara {
+	width: calc(50% - 20px);
+	background: var(--white, #fff);
+	padding: 20px;
+	border-radius: 8px;
+	box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+	box-sizing: border-box;
+}
+
+/* --- TAMPILAN HP (MOBILE) RE-STRUCTURED --- */
+@media (max-width: 992px) {
+	.card-acara {
+		width: 100%;        
+		max-width: 340px;   
+		margin: 0 auto 20px auto; 
+		display: block;
+		float: none;        
+	}
+	
+	.btn-pink {
+		font-family: sans-serif !important;
+		text-transform: uppercase !important;
+		font-weight: bold !important;
+		font-size: 14px !important; 
+		letter-spacing: 1px !important;
+		display: inline-block !important;
+		padding: 10px 28px !important;
+		border-radius: 50px !important; 
+		transition: 0.5s !important;
+		color: #ffffff !important; 
+		background-color: var(--pink) !important; 
+		background: var(--pink) !important;
+		border: none !important;
+		text-decoration: none !important;
+	}
+
+	.btn-pink:hover {
+		background-color: var(--pink-hover) !important;
+		background: var(--pink-hover) !important;
+		color: #ffffff !important;
+	}
+
+	#acara-section .section-title h1 {
+	    color: var(--pink) !important;
+	}
+} /* FIXED: Menutup Query Media khusus HP di sini agar tidak membungkus kode di bawahnya */
+
+.border-pink {
+	border-radius: 15px;
+	border: 2px solid var(--pink);
+}
+
+.btn-kirim {
+	font-weight: bold;
+	color: var(--white);
+	background: var(--pink);
+}
+
+.btn-kirim:hover {
+	background: var(--pink);
+	color: var(--white);
+}
+
+body {
+    padding-bottom: 90px !important; 
+}
+
+.rsvp-section {
+    padding-bottom: 100px !important;
+}
+
+#rsvp-form {
+    margin-top: -20px !important; 
+    position: relative;
+    z-index: 10;
+}
+
+.rsvp-section .section-title p {
+    margin-bottom: 5px !important;
+}
+
+#disqus_thread {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+#penutup-section {
+	position: relative;
+	height: auto !important; 
+	/* PERBAIKAN 1: Memperlebar padding atas & bawah agar tinggi gambar proporsional */
+	padding: 100px 0 180px 0 !important; 
+	color: var(--white);
+	display: flex;
+	align-items: center;
+}
+
+#penutup-section::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	right: 0;
+	bottom: 0;	
+	left: 0;
+	/* PERBAIKAN 2: Menggunakan dua layer gradasi (Gelap di atas untuk teks, dan gelap di sekeliling pinggir) */
+	background: 
+		linear-gradient(to bottom, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.8) 100%),
+		radial-gradient(circle at center bottom, rgba(0, 0, 0, 0) 20%, rgba(0, 0, 0, 0.9) 100%), 
+		url('../img/prewed15.jpg'); /* Pastikan nama file gambar penutup Anda sudah benar */
+	
+	/* PERBAIKAN 3: Memaksa fokus gambar ke bagian bawah (bottom) agar kedua tangan terlihat jelas */
+	background-position: center bottom !important;
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+
+#penutup-section {
+	position: relative;
+	height: auto !important; 
+	padding: 100px 0 180px 0 !important; 
+	color: var(--white);
+	display: flex;
+	align-items: center;
+}
+
+#penutup-section::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	right: 0;
+	bottom: 0;	
+	left: 0;
+	/* PERBAIKAN: Angka rgba diturunkan menjadi 0.1, 0.4, dan 0.5 agar jauh lebih terang */
+	background: 
+		linear-gradient(to bottom, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.4) 100%),
+		radial-gradient(circle at center bottom, rgba(0, 0, 0, 0) 40%, rgba(0, 0, 0, 0.5) 100%), 
+		url('../img/prewed15.jpg'); 
+	
+	background-position: center bottom !important;
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+
+/* Pembersihan karakter spasi ilegal agar warna teks footer bekerja 100% */
+#penutup-section ~ footer, 
+footer, 
+footer a, 
+footer p {
+    color: #1d3557 !important; 
+    text-decoration: none !important; 
+}
+
+/* Efek saat teks "Back to top" disentuh */
+footer a:hover {
+    color: #14243b !important; 
+}
+
+/* ==========================================================================
+   TUMPUKAN WARNA TEMA: DEEP NAVY BLUE (TIDAK MERUSAK LAYOUT ASLI)
+   ========================================================================== */
+
+:root {
+	--pink: #1d3557 !important;
+	--pink-muted: #f4f6f9 !important;
+	--pink-light: #e2eafc !important;
+	--pink-hover: #14243b !important;
+}
+
+/* Paksa semua elemen warna pink lama menjadi Navy Blue */
+.btn-pink, 
+a.btn.btn-pink, 
+.card-acara .btn-pink,
+.btn-kirim,
+.btn-kirim-rsvp,
+button.btn-kirim-rsvp {
+    background-color: #1d3557 !important;
+    background: #1d3557 !important;
+    border-color: #1d3557 !important;
+    color: #ffffff !important;
+}
+
+/* Efek Hover Tombol */
+.btn-pink:hover, 
+a.btn.btn-pink:hover,
+.btn-kirim:hover,
+.btn-kirim-rsvp:hover {
+    background-color: #14243b !important;
+    background: #14243b !important;
+    border-color: #14243b !important;
+    color: #ffffff !important;
+}
+
+/* Mengubah Teks Pink */
+.tect-pink, 
+.text-pink,
+#acara-section .section-title h1 {
+	color: #1d3557 !important;
+}
+
+/* Mengubah Latar Belakang Section Pink Muted */
+.section-bg {
+	background-color: #f4f6f9 !important;
+}
+
+/* Mengubah Border */
+.border-pink {
+	border: 2px solid #1d3557 !important;
+}
+
+/* Mengubah Warna Bar Navigasi Bawah */
+.nav {
+	background-color: #1d3557 !important;
+}
+
+/* Mengubah Scrollbar */
+::-webkit-scrollbar-track {
+	background: #e2eafc !important;
+}
+::-webkit-scrollbar-thumb {
+	background: #1d3557 !important;
+}
+::-webkit-scrollbar-thumb:hover {
+	background: #14243b !important;
+}
+
+/* Mengubah Overlay Hero Section (Cover) */
+#hero-section::before {
+	background: rgba(29, 53, 87, 0.4) !important;
+}
+
+/* Mengubah Teks Footer */
+#penutup-section ~ footer, 
+footer, 
+footer a, 
+footer p {
+    color: #1d3557 !important; 
+}
+footer a:hover {
+    color: #14243b !important; 
+}
+
+/* --- TEMBAK WARNA TEKS WEDDING GIFT & RSVP --- */
+.rsvp-section h2,
+.rsvp-section h3,
+.rsvp-section h4,
+.rsvp-section p,
+#rsvp-form label,
+#gift-section h2,
+#gift-section h3,
+#gift-section h4,
+#gift-section p,
+.modal-content h2,
+.modal-content h3 {
+    color: #1d3557 !important;
+}
+
+/* Jika teksnya dibungkus span atau link */
+.rsvp-section span,
+#gift-section span {
+    color: #1d3557 !important;
+}	
+
+/* --- PAKSA SEMUA ELEMEN TEKS PINK MENJADI NAVY --- */
+.text-pink, 
+.tect-pink,
+[class*="text-pink"],
+[class*="tect-pink"] {
+    color: #1d3557 !important;
+}
+
+/* --- TEMBAK JUDUL UTAMA DI SECTION RSVP & GIFT --- */
+#rsvp h1, #rsvp h2, #rsvp h3, #rsvp h4, #rsvp h5, #rsvp h6,
+#gift h1, #gift h2, #gift h3, #gift h4, #gift h5, #gift h6,
+.rsvp-section h1, .rsvp-section h2, .rsvp-section h3,
+#gift-section h1, #gift-section h2, #gift-section h3 {
+    color: #1d3557 !important;
+}
+
+/* --- KUNCI SCROLL SEBELUM DIKLIK --- */
+body.no-scroll {
+    overflow: hidden !important;
+    height: 100vh !important;
+}
